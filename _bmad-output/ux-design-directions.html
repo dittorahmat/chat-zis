@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat-ZIS Design Directions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Amiri&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .direction-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; }
+        .direction-card:hover { transform: translateY(-10px); }
+        .arabic { font-family: 'Amiri', serif; }
+    </style>
+</head>
+<body class="bg-slate-50 p-6 md:p-12">
+
+    <div class="max-w-7xl mx-auto">
+        <header class="mb-16 text-center">
+            <h1 class="text-4xl font-extrabold text-slate-900">Chat-ZIS Design Directions</h1>
+            <p class="text-slate-600 mt-4 text-lg">Eksplorasi 3 arah visual untuk pengalaman muzakki terbaik</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Direction 1: Modern Sanctuary -->
+            <div class="direction-card bg-white rounded-[2.5rem] shadow-xl overflow-hidden border border-emerald-50">
+                <div class="bg-emerald-600 h-3 w-full"></div>
+                <div class="p-8">
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Arah 1</span>
+                        <h3 class="text-xl font-bold">Modern Sanctuary</h3>
+                    </div>
+                    <p class="text-slate-500 text-sm mb-8">Fokus pada kedamaian batin. Visual lembut, font besar, dan banyak ruang untuk bernafas.</p>
+                    
+                    <div class="bg-emerald-50/50 rounded-3xl p-6 border border-emerald-100 space-y-4">
+                        <div class="flex gap-2">
+                            <div class="w-8 h-8 bg-emerald-200 rounded-full"></div>
+                            <div class="bg-white p-3 rounded-2xl rounded-tl-none text-[11px] shadow-sm italic">"Assalamu 'alaikum Ibu Aminah, mari kita sucikan harta dengan penuh ketenangan..."</div>
+                        </div>
+                        <div class="bg-emerald-600 text-white p-4 rounded-[2rem] text-center shadow-lg shadow-emerald-200">
+                            <div class="text-[10px] opacity-80 mb-1">NISHAB EMAS HARI INI</div>
+                            <div class="text-lg font-bold tracking-tight">Rp 85.000.000</div>
+                        </div>
+                    </div>
+                    <ul class="mt-8 space-y-2 text-xs text-slate-600">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Border Radius sangat besar (2rem)</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Tipografi Serif untuk Dalil</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Warna pastel menenangkan</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Direction 2: Fintech Minimalist -->
+            <div class="direction-card bg-white rounded-[1rem] shadow-xl overflow-hidden border border-slate-200">
+                <div class="bg-slate-900 h-3 w-full"></div>
+                <div class="p-8">
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="bg-slate-100 text-slate-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Arah 2</span>
+                        <h3 class="text-xl font-bold">Fintech Minimalist</h3>
+                    </div>
+                    <p class="text-slate-500 text-sm mb-8">Efisien, teknis, dan berorientasi pada data. Cocok untuk penggunaan cepat oleh profesional muda.</p>
+                    
+                    <div class="bg-slate-50 rounded-xl p-6 border border-slate-200 space-y-4 font-mono">
+                        <div class="flex justify-between items-center text-[10px] border-b pb-2">
+                            <span>TRANSACTION_ID</span>
+                            <span class="text-blue-600">#ZIS-2026-X1</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg border shadow-sm">
+                            <div class="text-[10px] text-slate-400">ESTIMATED ZAKAT</div>
+                            <div class="text-2xl font-bold text-slate-900 tracking-tighter">Rp 2.500.000</div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2 text-[10px]">
+                            <button class="bg-slate-900 text-white py-2 rounded">COPY DATA</button>
+                            <button class="bg-white border py-2 rounded">DETAILS</button>
+                        </div>
+                    </div>
+                    <ul class="mt-8 space-y-2 text-xs text-slate-600">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Font Sans-serif (Inter)</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Ikonografi fungsional</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Densitas informasi tinggi</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Direction 3: Interactive Guide -->
+            <div class="direction-card bg-white rounded-3xl shadow-xl overflow-hidden border border-amber-50">
+                <div class="bg-amber-500 h-3 w-full"></div>
+                <div class="p-8">
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="bg-amber-100 text-amber-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Arah 3</span>
+                        <h3 class="text-xl font-bold">Interactive Guide</h3>
+                    </div>
+                    <p class="text-slate-500 text-sm mb-8">Mengutamakan dialog dan penemuan. Penuh dengan elemen kartu yang bisa berinteraksi.</p>
+                    
+                    <div class="bg-amber-50/30 rounded-3xl p-6 border border-amber-100 space-y-4">
+                        <div class="bg-white p-4 rounded-2xl shadow-sm relative">
+                            <div class="text-primary font-bold text-xs mb-2 italic">Apakah Anda memiliki emas simpanan?</div>
+                            <div class="flex gap-2">
+                                <button class="px-4 py-1 rounded-full border border-amber-200 text-[10px] hover:bg-amber-500 hover:text-white transition">Ya, Punya</button>
+                                <button class="px-4 py-1 rounded-full border border-amber-200 text-[10px] hover:bg-amber-500 hover:text-white transition">Tidak Ada</button>
+                            </div>
+                        </div>
+                        <div class="p-4 border border-dashed rounded-2xl text-center bg-white">
+                            <div class="w-8 h-8 mx-auto bg-amber-100 rounded-full flex items-center justify-center text-amber-600 mb-2">?</div>
+                            <div class="text-[10px] text-slate-500">Tanya soal nishab emas</div>
+                        </div>
+                    </div>
+                    <ul class="mt-8 space-y-2 text-xs text-slate-600">
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Quick Reply Buttons</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Animasi hover & transisi</li>
+                        <li class="flex items-center gap-2"><svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Pola Chat-based Stepper</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <footer class="mt-20 p-10 bg-slate-900 rounded-[3rem] text-white">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <h4 class="text-2xl font-bold mb-4">Rekomendasi Strategi BMad</h4>
+                    <p class="text-slate-400 text-sm leading-relaxed">Untuk proyek Chat-ZIS, kami merekomendasikan **Hybrid Approach**: Mengambil kehangatan visual dari **Arah 1**, efisiensi tombol aksi dari **Arah 3**, dan transparansi data dari **Arah 2**.</p>
+                </div>
+                <div class="flex justify-end gap-4">
+                    <div class="p-4 bg-white/10 rounded-2xl text-center w-32 border border-white/10">
+                        <div class="text-2xl font-bold">100%</div>
+                        <div class="text-[10px] uppercase opacity-60">Akurasi</div>
+                    </div>
+                    <div class="p-4 bg-white/10 rounded-2xl text-center w-32 border border-white/10">
+                        <div class="text-2xl font-bold">&lt;2s</div>
+                        <div class="text-[10px] uppercase opacity-60">Latensi</div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>

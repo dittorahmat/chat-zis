@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #F0F4F0; /* Warm Green-tinted background */
+    --foreground: #1C1917;
+    --card: #FFFFFF;
+    --card-foreground: #1C1917;
+    --popover: #FFFFFF;
+    --popover-foreground: #1C1917;
+    --primary: #059669; /* Emerald 600 */
+    --primary-foreground: #FFFFFF;
+    --secondary: #E7EEE7;
+    --secondary-foreground: #064E3B;
+    --muted: #F5F5F4;
+    --muted-foreground: #78716C;
+    --accent: #D97706;
+    --accent-foreground: #FFFFFF;
+    --destructive: #EF4444;
+    --destructive-foreground: #FAFAF9;
+    --border: #D1D5DB;
+    --input: #D1D5DB;
+    --ring: #059669;
+    --radius: 0.75rem;
+  }
+}
+
+@layer utilities {
+  .chat-text {
+    font-size: var(--chat-font-size, 16px);
+    transition: font-size 0.2s ease-in-out;
+    line-height: 1.6;
+  }
+  .chat-bubble-container {
+    min-height: calc(var(--chat-font-size, 16px) * 2.5);
+  }
+  .scrollbar-zis::-webkit-scrollbar {
+    width: 5px;
+  }
+  .scrollbar-zis::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-zis::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--primary), transparent 70%);
+    border-radius: 10px;
+  }
+  .scrollbar-zis::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
